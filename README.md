@@ -1,31 +1,68 @@
-# Hotel Booking Cancellation Prediction
+# Statistical Techniques for Data Analysis
 
-## Project Overview
+**Student:** Gabriel Francisco Barbosa Silva
+**Student ID:** 2026444
+**Institution:** CCT College Dublin
 
-This repository contains the work developed for the Capstone Project of the Higher Diploma in Data Analytics for Business at CCT College Dublin.
+This repository contains my CA1 and CA2 statistical analysis projects, developed using Python and Jupyter Notebook.
 
-The project focuses on predicting hotel booking cancellations using machine learning and historical hotel reservation data.
+## CA1 – Hotel Booking Statistical Analysis
 
-## Project Aim
+This project explores hotel booking data using descriptive statistics, probability distributions and visualisations.
 
-The aim of the project is to develop a machine learning-based solution capable of predicting whether a hotel reservation is likely to be cancelled using information available at the time of booking.
+- **Notebook:** Data_Analatycs.ipynb
+- **Dataset used:** H2.csv from the Hotel Booking Demand dataset
+- **Dataset size:** 79,330 bookings and 31 variables
 
-## Project Objectives
+## CA2 – Statistical Analysis of Restaurant Bills and Tips
 
-- Analyse and prepare historical hotel booking data.
-- Identify patterns associated with hotel booking cancellations.
-- Develop and compare machine learning classification models.
-- Evaluate model performance using appropriate classification metrics.
-- Present the findings through a business-oriented dashboard.
+This project investigates whether higher restaurant bills are associated with larger tips. My experience working in bars and restaurants motivated my interest in tipping patterns.
 
-## Technologies
+- **Notebook:** GabrielBarbosa_Statistics_CA2.ipynb
+- **Dataset:** tips.csv
+- **Dataset size:** 244 transactions and 7 variables
+- **Source:** https://github.com/mwaskom/seaborn-data/blob/master/tips.csv
 
-- Python
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Jupyter Notebook / Google Colab
+### Analysis
 
-## Project Status
+The notebook includes:
 
-The project is currently under development as part of the CCT College Dublin Capstone Project.
+- Data quality checks and descriptive statistics.
+- Visualisations of bills, tips and group differences.
+- Confidence intervals for the mean tip at 90%, 95% and 99%.
+- Five inferential statistical tests:
+  1. Welch’s t-test: total bills at lunch and dinner.
+  2. Mann–Whitney U test: tips at lunch and dinner.
+  3. Kruskal–Wallis test: tips by day.
+  4. Spearman correlation: total bill and tip.
+  5. Chi-square test: smoking status and meal time.
+- Holm’s adjustment for multiple testing.
+- Further exploration of tip percentages.
+- Discussion, limitations, conclusion and references.
+
+### Main Findings
+
+After Holm’s adjustment, two results remained statistically significant:
+
+- Mean total bills differed between lunch and dinner, with higher average bills at dinner.
+- Higher bills were associated with larger tip amounts.
+
+The other three tests were not statistically significant after adjustment. These findings do not establish causation and may not generalise beyond the restaurant studied.
+
+### How to Run the CA2 Notebook
+
+1. Download GabrielBarbosa_Statistics_CA2.ipynb and tips.csv into the same folder.
+2. Install the required Python packages:
+
+   pip install pandas matplotlib seaborn scipy statsmodels jupyter
+
+3. Open the notebook in Jupyter.
+4. Restart the kernel and run all cells in order.
+
+### Video Presentation
+
+To be added after recording.
+
+## References
+
+Dataset sources and statistical references are provided in the notebooks.
